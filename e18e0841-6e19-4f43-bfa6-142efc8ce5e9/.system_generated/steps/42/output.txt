@@ -1,0 +1,44 @@
+Created At: 2026-11-28T19:48:35-03:00
+Completed At: 2026-11-28T19:48:50-03:00
+The search for ""Antigravity 2.0" OR "Google Antigravity" cambiar idioma español menu OR settings language" returned the following summary:
+Para cambiar el idioma de la interfaz a **español** en **Google Antigravity**, puedes seguir cualquiera de estos métodos dependiendo de si estás usando la aplicación de escritorio/editor o la versión web:
+
+### Método 1: Desde la Paleta de Comandos (Aplicación de Escritorio / Editor)
+Si la interfaz de tu aplicación está en inglés y quieres cambiarla rápidamente[1]:
+1. Presiona las teclas **`Ctrl + Shift + P`** (en Windows/Linux) o **`Cmd + Shift + P`** (en Mac) para abrir la Paleta de comandos[2][1].
+2. Escribe y busca la opción: **`Configure Display Language`**[2].
+3. Selecciónala de la lista y elige **Español** (o *Español - América Latina*)[3][2][4].
+4. Confirma y **reinicia la aplicación** para que se apliquen los cambios de idioma[2].
+
+---
+
+### Método 2: Desde el Menú de Configuración (*Settings*)
+Si prefieres hacerlo de forma manual mediante los menús:
+1. Ve al menú principal o haz clic en el icono de engranaje (**Settings** / Configuración).
+2. Busca la sección de preferencias generales o de idioma (**Language** / *Display Language*)[2].
+3. Despliega la lista de idiomas disponibles y selecciona **Español**[3][4].
+4. Guarda los cambios o reinicia el entorno si el sistema te lo solicita[2].
+
+---
+
+### Método 3: Forzar el idioma mediante la URL (Versión Web / Experimentos de Gravedad)
+Si estás accediendo a la versión interactiva web de Antigravity y los botones o menús cargan en inglés[5]:
+* Añade el parámetro de idioma al final de la dirección web en tu navegador agregando **`?hl=es`** (por ejemplo: `https://.../?hl=es`) y recarga la página[5]. Esto forzará a que los elementos interactivos y los scripts de la interfaz cambien al español[5].
+
+---
+
+### Consejo adicional para la IA (Agentes y Prompts)
+Si lo que buscas es que los agentes de IA te respondan siempre en español dentro de tus proyectos, puedes configurar una regla global[6]:
+1. Ve a **Settings** o abre el panel de **Customizations**[6].
+2. Entra en la pestaña **Rules** y añade una regla global (`+ Global`)[6].
+3. Escribe la instrucción: *"Responde siempre en español, también en los planes, las listas y los artefactos"*[6].
+
+Sources:
+[1] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-YhRdkHit1VRG6hpI7u4Xa0xQzIffnnPkpyGoKvmC8tqBNjD5wjrA8uR6AYDgbqwTuUkMvJwJq71nopTufp0neYrnpCcpWxg2pyvEPZkPNmeI4bYa2TyrG2dxV0JL0lA=)
+[2] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGH-mXL9eHQbOqxDFT8ch7ZHNxJl8RIzjTOm87oV2QWoyRKXp2TQT_wC65P2UJtrJo_ThbvAYY7e-n5tHtf1bVcbMOPOrRLryNduXRecBaN-J1-O7-smMIawBYNTp7RXbc=)
+[3] [google.dev](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMI_i0exqUSpuOJFLdTN6_pZloLtqWTKEP9z2tPlKfGtOGTOIxtk7dJ8RQv9VqtdF-4AxkRSW1X067xw03oqC4HDoV3b1mpOrLcqaDF0wGieiU17E2ZTSn7o2u0VVlLpyDLBECWlkiowDulEH6gY9N324BqUCVQgd4qQfQXnCrGg==)
+[4] [google.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAYf15cSUv5mzHEhSTTW9mOjv5LhaZzdISJo9H82GXgHPuxY5v-Q3Xin0hQTbvqg25zNoRfirVYPlKlQCnDURn338YaY2eW8me_-QcsubH7g9IU6pgI8CJdOZJ3nLRXRdfAA0cNn8o7Hk1n1o2O-WZ5CcW1_1BRCPSs13jWPGCcbPi0whVMUfs)
+[5] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPzz5vmLlwl6bIZbAhxPrtndNw86uXWzuRVTwezJ0YIgcaAD_kPVVJDopwNh-4b2nzgqCaCNenJprVhWfuIDE76rYv-jggmJzVB36pJGBDevU2AJpqVRR8tRlDZceTUJ4=)
+[6] [javiersaezhurtado.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqX3TTf5WXokGEoIBCx_FfajkaFB0jqjqfWteVGRwYA37pnrOn1XM0sjdyvSG_mQxUKLM_kIyATyzfjsH4KcXr711lq0XkTv1RprNahCObA9674rhFffqornsTkCdPCUdbQJRKb8_coUGZN87BKQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,16 @@
+Created At: 2026-11-28T19:50:12-03:00
+Completed At: 2026-11-28T19:50:17-03:00
+Command exited with code 0.
+
+Command output:
+
+Name           
+----           
+hooks.md       
+json_configs.md
+mcp_servers.md 
+plugins.md     
+rules.md       
+skills.md      
+
+

@@ -1,0 +1,24 @@
+Created At: 2026-11-28T19:46:19-03:00
+Completed At: 2026-11-28T19:46:36-03:00
+The search for "site:antigravity.google language OR locale OR spanish OR español OR menu" returned the following summary:
+En la plataforma de desarrollo y documentación oficial de **Google Antigravity** (`antigravity.google`), las opciones de idioma y localización se gestionan directamente desde las preferencias de la interfaz o el menú de configuración de la aplicación/sitio web[1]. 
+
+### Idiomas disponibles en la interfaz:
+La plataforma admite múltiples configuraciones regionales, entre las que se incluyen[1]:
+* **Español (España)** y **Español (México)** (`ES-MX`)[1]
+* English (United States / Canada / United Kingdom)[1]
+* Français (France)[1]
+* Deutsch (Deutschland)[1]
+* Italiano (Italia)[1]
+* Português (Brasil)[1]
+* Japanese, Chinese, Korean, Hindi, Thai, Polish, etc.[1]
+
+### Cómo cambiar el idioma o acceder al menú de configuración:
+1. **En la interfaz web / documentación:** Puedes desplegar el selector de localización/idioma (ubicado normalmente en las opciones de configuración general o en la barra de navegación del sitio oficial), donde podrás alternar entre inglés, **español** y otros idiomas compatibles[1].
+2. **En la aplicación de escritorio o IDE (Antigravity App / Extensiones):** Si necesitas cambiar el idioma de visualización de la interfaz de comandos o del editor, puedes acceder al menú de configuración general (`Settings` / Preferencias) o utilizar los atajos de paleta de comandos (como `Ctrl + Shift + P` o `Cmd + Shift + P` en extensiones basadas en entorno de desarrollo) para buscar la opción de configuración de idioma de pantalla (*Configure Display Language*)[2].
+
+Sources:
+[1] [antigravity.google](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy97HCm8zNrgsUmEcm2pslDPEcbKmw5hpf_p6KfdrKPGDTyPzxagEl_KoMKYjCONIoPbbHpA3ugQR49YHNG4WcNgnvnj1vsTLgjcknKvMCkoGxaXmPTD6dnk_o075mr84sNQ3TP5pz0OnBIRB1nF5HZpQ=)
+[2] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwf5Dt8O7eyT31vTM2izvpeqEHIKnBrgAjJmfVEHHGV9R9WDVLJmJJeshO8RyIPDFtaLRq-wYu1tWk6_b9iGFKATtZWZ-aM9ruYCG34AfoTVj2xxsUzfwBumUkF98Olhw=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

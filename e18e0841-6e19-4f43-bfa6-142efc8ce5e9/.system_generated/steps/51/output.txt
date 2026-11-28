@@ -1,0 +1,13 @@
+Created At: 2026-11-28T19:49:41-03:00
+Completed At: 2026-11-28T19:50:07-03:00
+Command exited with code 0.
+
+Command output:
+False
+True
+
+FullName                                          
+--------                                          
+C:\Users\Gustavo\AppData\Local\antigravity-updater
+
+

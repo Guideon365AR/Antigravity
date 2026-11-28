@@ -1,0 +1,32 @@
+Created At: 2026-11-28T19:49:06-03:00
+Completed At: 2026-11-28T19:49:16-03:00
+Command exited with code 0.
+
+Command output:
+/node_modules/@bufbuild/protobuf/dist/cjs/package.json
+/node_modules/@bufbuild/protobuf/package.json
+/node_modules/@connectrpc/connect/dist/cjs/package.json
+/node_modules/@connectrpc/connect/package.json
+/node_modules/@connectrpc/connect-node/dist/cjs/package.json
+/node_modules/@connectrpc/connect-node/package.json
+/node_modules/argparse/package.json
+/node_modules/builder-util-runtime/package.json
+/node_modules/chrome-devtools-mcp/package.json
+/node_modules/debug/package.json
+/node_modules/electron-log/package.json
+/node_modules/electron-updater/package.json
+/node_modules/fs-extra/package.json
+/node_modules/graceful-fs/package.json
+/node_modules/js-yaml/package.json
+/node_modules/jsonfile/package.json
+/node_modules/lazy-val/package.json
+/node_modules/lodash.escaperegexp/package.json
+/node_modules/lodash.isequal/package.json
+/node_modules/ms/package.json
+/node_modules/sax/package.json
+/node_modules/semver/package.json
+/node_modules/tiny-typed-emitter/package.json
+/node_modules/universalify/package.json
+/dist/languageServer.js
+/dist/menu.js
+/package.json

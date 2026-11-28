@@ -1,0 +1,31 @@
+Created At: 2026-11-28T19:47:00-03:00
+Completed At: 2026-11-28T19:47:18-03:00
+The search for ""antigravity" "Display Language" OR "locale.json" OR "español" site:antigravity.google OR "Configure Display Language" antigravity" returned the following summary:
+Para cambiar el idioma de la interfaz de **Google Antigravity** a español (o configurar el idioma de visualización), puedes seguir estos pasos generales dependiendo de si estás usando la aplicación de escritorio/IDE o las funciones de los agentes:
+
+### 1. Cambiar el idioma de la interfaz (Display Language)
+Si utilizas el entorno de Antigravity basado o integrado con extensiones de tipo IDE (como VS Code):
+1. Abre la paleta de comandos presionando **`Ctrl + Shift + P`** (en Windows/Linux) o **`Cmd + Shift + P`** (en Mac)[1][2].
+2. Escribe y busca la opción **`Configure Display Language`**[1][2].
+3. Selecciona **español** (si el paquete de idioma está disponible o instalado) y haz clic en **Restart** para reiniciar la aplicación[1][2].
+
+*(Nota: En versiones independientes recientes de Antigravity 2.0 GUI, las opciones nativas de configuración de idioma de interfaz pueden estar limitadas o depender directamente del idioma del sistema o paquetes de localización de la comunidad)[3][4].*
+
+---
+
+### 2. Forzar a que los agentes de Antigravity respondan en español
+Si la interfaz ya está en tu idioma pero la Inteligencia Artificial o los agentes de desarrollo responden en inglés por defecto[5], puedes configurar las **Global Rules** (Reglas globales):
+1. Haz clic en el ícono de los tres puntos en la esquina superior derecha del chat del agente[2][5].
+2. Selecciona **Customizations** y luego ve a la sección de **Rules** (puedes crear un archivo global como `GEMINI.md`)[2][5].
+3. Añade una directiva clara de idioma, por ejemplo[5]:
+   > *Mandatory Requirement: All replies, thought processes, implementation plans, and task lists must always be written and answered in Spanish.*
+4. **Consejo importante:** Al iniciar una nueva conversación con el agente, envíale primero un mensaje como *"¿Puedes leer mis reglas?"* para asegurarte de que cargue la configuración regional antes de ejecutar tareas complejas[5].
+
+Sources:
+[1] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLUABuIRVssj8fdRKB40L_KX2j3ZQsCuygM3UgTjSKWPcjlNAip0kt3OoJnkgP6v0eiDcRlgqJq9cuiTNgtEraW-6J4ZQVSXG8P1TYalQV-EHX3llbxwgq05YxWR5DT2Fy)
+[2] [lanxk.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOyUnoJCP0iD-I8OUT5ons7WK8eZTWvEfvmWipaDaKrtnvJM2TziZzjr3ppiCqN9Y5hmjSMNXRxsXs5armGAWkXyn3qd0BDIYVOMjeqTWaVuuvZQFoxo5NEiAi-zws9SIjgtBMgjYU7jkojOQn)
+[3] [google.dev](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkBobHDI-qKBev_eCVm1ZUkQoaFSoRBB_GEL3yyPwagaFwJiSUMtZy0fUkDRU8Yl_tDt8xP2gA7G8H0ratWxo8Zf0a2uL2_8YB8wCMG23o_6oZE8gUGFBAj8u46dz5hEjURzmj6Xm3P3MjKJJMozrYwG89dxPc3XEcIHjO5fzVMek=)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl6npfcZ8uaCcgwbbJBgkcM2YCxSJHgBohVS765PP_wjIxhC9JxQ4bZvQXhFbQx71PwQ0G32Ez7aA7VKnue8hcWgcptzv3TfQb85jRmKqQuXxr8KbP66cCk2g1YZP84_lMIMNP7A2RCFWHwJXgqKqNEvtcMPG7hw==)
+[5] [sofarbot.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJUlZQ68ED5JNsbdE1hy_BLP9dxRpO2c0Xq62fQsjSgyASq9DT3FjmVSYKp9OYAycSBDPpXbu8QsmAQMv72l27Eiuqo2MhkUH0Ks2xIhf0QQqITP6ItQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

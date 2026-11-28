@@ -1,0 +1,30 @@
+Created At: 2026-11-28T19:48:04-03:00
+Completed At: 2026-11-28T19:48:10-03:00
+Command exited with code 1.
+
+Command output:
+
+Name                      Mode  
+----                      ----  
+locales                   d-----
+resources                 d-----
+Antigravity.exe           -a----
+chrome_100_percent.pak    -a----
+chrome_200_percent.pak    -a----
+d3dcompiler_47.dll        -a----
+dxcompiler.dll            -a----
+dxil.dll                  -a----
+ffmpeg.dll                -a----
+icudtl.dat                -a----
+LICENSE.electron.txt      -a----
+LICENSES.chromium.html    -a----
+resources.pak             -a----
+snapshot_blob.bin         -a----
+Uninstall Antigravity.exe -a----
+v8_context_snapshot.bin   -a----
+version                   -a----
+vk_swiftshader.dll        -a----
+vk_swiftshader_icd.json   -a----
+vulkan-1.dll              -a----
+
+

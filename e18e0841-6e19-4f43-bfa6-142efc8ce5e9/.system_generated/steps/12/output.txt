@@ -1,0 +1,72 @@
+Created At: 2026-11-28T19:46:19-03:00
+Completed At: 2026-11-28T19:46:32-03:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                 Mode  
+--------                                                                                 ----  
+C:\Users\Gustavo\.gemini\antigravity-ide\annotations                                     d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\backups                                         d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\bin                                             d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\brain                                           d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\browser_recordings                              d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\code_tracker                                    d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\context_state                                   d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\conversations                                   d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\html_artifacts                                  d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\implicit                                        d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\knowledge                                       d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\playground                                      d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\prompting                                       d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\scratch                                         d-----
+C:\Users\Gustavo\.gemini\antigravity-ide\installation_id                                 -a----
+C:\Users\Gustavo\.gemini\antigravity-ide\mcp_config.json                                 -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\Backups                                     d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\bin                                         d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\blob_storage                                d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\Cache                                       d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\CachedConfigurations                        d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\CachedData                                  d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\CachedExtensionVSIXs                        d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\CachedProfilesData                          d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\Code Cache                                  d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\Crashpad                                    d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\DawnGraphiteCache                           d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\DawnWebGPUCache                             d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\Dictionaries                                d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\GPUCache                                    d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\GPUPersistentCache                          d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\GrShaderCache                               d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\Local Storage                               d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\logs                                        d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\Network                                     d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\Partitions                                  d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\Service Worker                              d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\Session Storage                             d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\ShaderCache                                 d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\Shared Dictionary                           d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\shared_proto_db                             d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\User                                        d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\VideoDecodeStats                            d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\WebStorage                                  d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\.updaterId                                  -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\app_storage.json                            -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\credential-user-scope                       -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\declarative_performance_observer.db         -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\declarative_performance_observer.db-journal -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\DIPS                                        -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\DIPS-wal                                    -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\languagepacks.json                          -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\Local State                                 -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\lockfile                                    -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\machineid                                   -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\Preferences                                 -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\SharedStorage                               -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\window_state.json                           -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity                                             d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity                                                   
+C:\Users\Gustavo\AppData\Roaming\Codex                                                         
+C:\Users\Gustavo\AppData\Roaming\OpenCode                                                      
+
+

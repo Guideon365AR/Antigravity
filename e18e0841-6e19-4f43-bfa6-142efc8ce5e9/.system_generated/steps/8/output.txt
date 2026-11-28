@@ -1,0 +1,52 @@
+Created At: 2026-11-28T19:45:46-03:00
+Completed At: 2026-11-28T19:46:15-03:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                                           Mode  
+--------                                                           ----  
+C:\Users\Gustavo\.gemini\antigravity                               d-----
+C:\Users\Gustavo\.gemini\antigravity-backup                        d-----
+C:\Users\Gustavo\.gemini\antigravity-browser-profile               d-----
+C:\Users\Gustavo\.gemini\antigravity-ide                           d-----
+C:\Users\Gustavo\.gemini\config                                    d-----
+C:\Users\Gustavo\.gemini\GEMINI.md                                 -a----
+C:\Users\Gustavo\.gemini\config\node_modules                       d-----
+C:\Users\Gustavo\.gemini\config\plugins                            d-----
+C:\Users\Gustavo\.gemini\config\projects                           d-----
+C:\Users\Gustavo\.gemini\config\sidecars                           d-----
+C:\Users\Gustavo\.gemini\config\.migrated                          -a----
+C:\Users\Gustavo\.gemini\config\config.json                        -a----
+C:\Users\Gustavo\.gemini\config\mcp_config.json                    -a----
+C:\Users\Gustavo\.gemini\antigravity\annotations                   d-----
+C:\Users\Gustavo\.gemini\antigravity\backups                       d-----
+C:\Users\Gustavo\.gemini\antigravity\bin                           d-----
+C:\Users\Gustavo\.gemini\antigravity\brain                         d-----
+C:\Users\Gustavo\.gemini\antigravity\browser_recordings            d-----
+C:\Users\Gustavo\.gemini\antigravity\builtin                       d-----
+C:\Users\Gustavo\.gemini\antigravity\cache                         d-----
+C:\Users\Gustavo\.gemini\antigravity\code_tracker                  d-----
+C:\Users\Gustavo\.gemini\antigravity\context_state                 d-----
+C:\Users\Gustavo\.gemini\antigravity\conversations                 d-----
+C:\Users\Gustavo\.gemini\antigravity\crashes                       d-----
+C:\Users\Gustavo\.gemini\antigravity\daemon                        d-----
+C:\Users\Gustavo\.gemini\antigravity\html_artifacts                d-----
+C:\Users\Gustavo\.gemini\antigravity\implicit                      d-----
+C:\Users\Gustavo\.gemini\antigravity\knowledge                     d-----
+C:\Users\Gustavo\.gemini\antigravity\lib                           d-----
+C:\Users\Gustavo\.gemini\antigravity\mcp                           d-----
+C:\Users\Gustavo\.gemini\antigravity\playground                    d-----
+C:\Users\Gustavo\.gemini\antigravity\plugin_data                   d-----
+C:\Users\Gustavo\.gemini\antigravity\presence                      d-----
+C:\Users\Gustavo\.gemini\antigravity\prompting                     d-----
+C:\Users\Gustavo\.gemini\antigravity\scratch                       d-----
+C:\Users\Gustavo\.gemini\antigravity\sidecar_data                  d-----
+C:\Users\Gustavo\.gemini\antigravity\agyhub_summaries_proto.pb     -a----
+C:\Users\Gustavo\.gemini\antigravity\antigravity_state.pbtxt       -a----
+C:\Users\Gustavo\.gemini\antigravity\conversation_summaries.db     -a----
+C:\Users\Gustavo\.gemini\antigravity\conversation_summaries.db-shm -a----
+C:\Users\Gustavo\.gemini\antigravity\conversation_summaries.db-wal -a----
+C:\Users\Gustavo\.gemini\antigravity\installation_id               -a----
+
+

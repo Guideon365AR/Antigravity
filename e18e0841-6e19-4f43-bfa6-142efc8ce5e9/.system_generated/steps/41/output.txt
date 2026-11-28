@@ -1,0 +1,14 @@
+Created At: 2026-11-28T19:48:35-03:00
+Completed At: 2026-11-28T19:48:46-03:00
+Command exited with code 0.
+
+Command output:
+
+Name  
+----  
+app.md
+cli.md
+ide.md
+sdk.md
+
+

@@ -1,0 +1,37 @@
+Created At: 2026-11-28T19:47:26-03:00
+Completed At: 2026-11-28T19:47:35-03:00
+Command exited with code 1.
+
+Command output:
+
+FullName                                 Mode  
+--------                                 ----  
+C:\Users\Gustavo\.antigravity\extensions d-----
+C:\Users\Gustavo\.antigravity\argv.json  -a----
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+                                               
+
+

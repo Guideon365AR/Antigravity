@@ -1,0 +1,12 @@
+Created At: 2026-11-28T19:48:35-03:00
+Completed At: 2026-11-28T19:48:42-03:00
+Command exited with code 0.
+
+Command output:
+
+ProcessName                   Path                                                               
+-----------                   ----                                                               
+Antigravity                   C:\Users\Gustavo\AppData\Local\Programs\Antigravity\Antigravity.exe
+codex-windows-sandbox-service                                                                    
+
+

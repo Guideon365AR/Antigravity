@@ -1,0 +1,42 @@
+Created At: 2026-11-28T19:48:13-03:00
+Completed At: 2026-11-28T19:48:21-03:00
+Command exited with code 0.
+
+Command output:
+44.9.1
+
+Name                                                  Mode  
+----                                                  ----  
+app.asar.unpacked                                     d-----
+bin                                                   d-----
+app-update.yml                                        -a----
+app.asar                                              -a----
+default_app.asar                                      -a----
+elevate.exe                                           -a----
+alefragnani.project-manager-13.1.1-universal                
+devsense.composer-php-vscode-1.70.18851-universal           
+devsense.intelli-php-vscode-0.12.17700-win32-x64            
+devsense.phptools-vscode-1.70.18840-win32-x64               
+devsense.profiler-php-vscode-1.70.18851-universal           
+golang.go-0.52.2-universal                                  
+llvm-vs-code-extensions.vscode-clangd-0.4.0-universal       
+meta.pyrefly-1.0.0-win32-x64                                
+ms-azuretools.vscode-containers-2.4.4-universal             
+ms-azuretools.vscode-docker-2.0.0-universal                 
+ms-python.debugpy-2026.6.0-win32-x64                        
+ms-python.python-2026.4.0-universal                         
+ms-python.vscode-python-envs-1.20.1-universal               
+ms-vscode.powershell-2025.4.0-universal                     
+redhat.java-1.54.0-win32-x64                                
+shopify.ruby-lsp-0.10.3-universal                           
+tomoki1207.pdf-1.2.2-universal                              
+vscjava.vscode-gradle-3.17.3-universal                      
+vscjava.vscode-java-debug-0.59.0-universal                  
+vscjava.vscode-java-dependency-0.27.3-universal             
+vscjava.vscode-java-pack-0.30.5-universal                   
+vscjava.vscode-java-test-0.45.0-universal                   
+vscjava.vscode-maven-0.45.3-universal                       
+.obsolete                                                   
+extensions.json                                             
+
+

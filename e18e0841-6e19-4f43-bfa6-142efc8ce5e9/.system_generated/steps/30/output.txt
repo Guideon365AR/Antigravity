@@ -1,0 +1,43 @@
+Created At: 2026-11-28T19:47:46-03:00
+Completed At: 2026-11-28T19:47:57-03:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                           
+--------                                           
+C:\Users\Gustavo\AppData\Local\Programs\Antigravity
+C:\Users\Gustavo\AppData\Local\Programs\Common     
+C:\Users\Gustavo\AppData\Local\Programs\Cua        
+C:\Users\Gustavo\AppData\Local\Programs\Lenovo     
+C:\Users\Gustavo\AppData\Local\Programs\LNV        
+C:\Users\Gustavo\AppData\Local\Programs\Notion     
+C:\Users\Gustavo\AppData\Local\Programs\Obsidian   
+C:\Users\Gustavo\AppData\Local\Programs\Python     
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+
+

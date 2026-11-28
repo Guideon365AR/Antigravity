@@ -1,0 +1,14 @@
+Created At: 2026-11-28T19:48:25-03:00
+Completed At: 2026-11-28T19:48:30-03:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                             
+--------                                                                             
+C:\Users\Gustavo\AppData\Local\Programs\Antigravity\resources\bin\language_server.exe
+                                                                                     
+                                                                                     
+{"electron":{"media":{"device_id_salt":"85C236FF5EC7DB839A71AB11B307F2CF"}},"migrated_user_scripts_toggle":true,"spellcheck":{"dictionaries":["en-US"],"dictionary":""}}
+
+

@@ -1,0 +1,51 @@
+Created At: 2026-11-28T19:47:00-03:00
+Completed At: 2026-11-28T19:47:16-03:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                    Mode  
+--------                                                                                    ----  
+C:\Users\Gustavo\.gemini\config\node_modules                                                d-----
+C:\Users\Gustavo\.gemini\config\plugins                                                     d-----
+C:\Users\Gustavo\.gemini\config\projects                                                    d-----
+C:\Users\Gustavo\.gemini\config\sidecars                                                    d-----
+C:\Users\Gustavo\.gemini\config\.migrated                                                   -a----
+C:\Users\Gustavo\.gemini\config\config.json                                                 -a----
+C:\Users\Gustavo\.gemini\config\mcp_config.json                                             -a----
+C:\Users\Gustavo\.gemini\config\node_modules\sidecar_sdk                                    d-----
+C:\Users\Gustavo\.gemini\config\plugins\canva                                               d-----
+C:\Users\Gustavo\.gemini\config\plugins\chrome-devtools-plugin                              d-----
+C:\Users\Gustavo\.gemini\config\plugins\figma                                               d-----
+C:\Users\Gustavo\.gemini\config\plugins\firebase                                            d-----
+C:\Users\Gustavo\.gemini\config\plugins\gcalendar                                           d-----
+C:\Users\Gustavo\.gemini\config\plugins\gdocs                                               d-----
+C:\Users\Gustavo\.gemini\config\plugins\gdrive                                              d-----
+C:\Users\Gustavo\.gemini\config\plugins\gmail                                               d-----
+C:\Users\Gustavo\.gemini\config\plugins\google-antigravity-sdk                              d-----
+C:\Users\Gustavo\.gemini\config\plugins\gsheets                                             d-----
+C:\Users\Gustavo\.gemini\config\plugins\gslides                                             d-----
+C:\Users\Gustavo\.gemini\config\plugins\kling-ai                                            d-----
+C:\Users\Gustavo\.gemini\config\plugins\mobbin                                              d-----
+C:\Users\Gustavo\.gemini\config\plugins\modern-web-guidance-plugin                          d-----
+C:\Users\Gustavo\.gemini\config\plugins\netlify                                             d-----
+C:\Users\Gustavo\.gemini\config\plugins\scientific-literature                               d-----
+C:\Users\Gustavo\.gemini\config\projects\2624cdb3-d0da-4a76-b2d8-712898af2885.json          -a----
+C:\Users\Gustavo\.gemini\config\projects\36d6250d-d415-46e1-893a-6ae7ee686efe.json          -a----
+C:\Users\Gustavo\.gemini\config\projects\595e4672-5226-4bb0-8b92-1a6fb2135e2b.json          -a----
+C:\Users\Gustavo\.gemini\config\projects\5c249130-3829-475c-b704-28480aa6bad7.json          -a----
+C:\Users\Gustavo\.gemini\config\projects\5c88d112-4c0e-422d-9d51-e7d2a36fb14c.json          -a----
+C:\Users\Gustavo\.gemini\config\projects\66e9b9d3-24d9-4d42-ba31-7522e6074a67.json          -a----
+C:\Users\Gustavo\.gemini\config\projects\b160fb87-38e3-4604-af00-95a6b8cdae29.json          -a----
+C:\Users\Gustavo\.gemini\config\projects\b28f0dbd-2262-4579-9af0-6259e090c0eb.json          -a----
+C:\Users\Gustavo\.gemini\config\projects\c75d1692-f67a-48b4-bd6e-bc774dd256f3.json          -a----
+C:\Users\Gustavo\.gemini\config\projects\f665185b-8e66-4654-b54e-b3cc3784d874.json          -a----
+C:\Users\Gustavo\.gemini\config\projects\f9393b4e-9a01-4023-b45d-6f4da0bb8143.json          -a----
+C:\Users\Gustavo\.gemini\config\projects\outside-of-project.json                            -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\User\globalStorage\alefragnani.project-manager d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\User\globalStorage\ms-vscode.powershell        d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\User\globalStorage\state.vscdb                 -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\User\globalStorage\state.vscdb.backup          -a----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\User\globalStorage\storage.json                -a----
+
+

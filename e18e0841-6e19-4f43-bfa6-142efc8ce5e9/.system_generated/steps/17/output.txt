@@ -1,0 +1,15 @@
+Created At: 2026-11-28T19:46:41-03:00
+Completed At: 2026-11-28T19:46:56-03:00
+Command exited with code 0.
+
+Command output:
+
+FullName                                                           Mode  
+--------                                                           ----  
+C:\Users\Gustavo\AppData\Roaming\Antigravity\User\globalStorage    d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\User\History          d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\User\snippets         d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\User\workspaceStorage d-----
+C:\Users\Gustavo\AppData\Roaming\Antigravity\User\settings.json    -a----
+
+
